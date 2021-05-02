@@ -14,10 +14,12 @@ c.shape[1] -> 列数
 ## Numpy.arange()
 ```py
 # Parse csv files to numpy array
-Numpy.arange(5)
+numpy.arange(5)
+numpy.arange(1,5)
 ```
 ```sh
 [0 1 2 3 4]
+[1 2 3 4]
 ```
 ## Numpy.array
  ### csv -> numpy array
